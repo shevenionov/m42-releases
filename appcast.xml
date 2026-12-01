@@ -3,13 +3,13 @@
   <channel>
     <title>M42</title>
     <item>
-      <title>0.9.3</title>
-      <pubDate>Mon, 23 Nov 2026 22:39:22 +0000</pubDate>
-      <sparkle:version>202611231437</sparkle:version>
-      <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
+      <title>0.10</title>
+      <pubDate>Tue, 01 Dec 2026 01:09:23 +0000</pubDate>
+      <sparkle:version>202611301707</sparkle:version>
+      <sparkle:shortVersionString>0.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>With a video open, Space now pauses and plays it instead of closing it. Esc closes it</li></ul>]]></description>
-      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.9.3-202611231437/M42.zip" length="5237072" type="application/octet-stream" sparkle:edSignature="ihUnhXYJJyR3D3JyA/8Jo8TNvoeI+k9BImEHTfmLC6TH8u8nAxWxK+HYCJ/vKUPE+TixZ6ALY9dXoXZChURhDw=="/>
+      <description><![CDATA[<ul><li>Text files open as a screenplay page: Markdown and plain-text notes become a page to write on, in typewriter letters, with each line set as a scene heading, action, character, dialogue or direction</li><li>Tab or ⌘1 to ⌘5 changes what a line is, and the bar at the bottom shows it</li><li>The file stays ordinary Markdown, so it reads fine anywhere else</li><li>A script's card in the grid is the top of its first page</li></ul>]]></description>
+      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.10-202611301707/M42.zip" length="5339117" type="application/octet-stream" sparkle:edSignature="5qYtQXPxIJkSfdOrSvRLKEH7uWF0oT+D9xrI1TNpseTUHA+R90Mw+adK3xNaN4KmQskvW7Z/fvFJtpvzB/uNBQ=="/>
     </item>
   </channel>
 </rss>
