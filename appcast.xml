@@ -3,13 +3,13 @@
   <channel>
     <title>M42</title>
     <item>
-      <title>0.10</title>
-      <pubDate>Tue, 01 Dec 2026 01:09:23 +0000</pubDate>
-      <sparkle:version>202611301707</sparkle:version>
-      <sparkle:shortVersionString>0.10</sparkle:shortVersionString>
+      <title>0.10.1</title>
+      <pubDate>Wed, 02 Dec 2026 23:44:52 +0000</pubDate>
+      <sparkle:version>202612021542</sparkle:version>
+      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Text files open as a screenplay page: Markdown and plain-text notes become a page to write on, in typewriter letters, with each line set as a scene heading, action, character, dialogue or direction</li><li>Tab or ⌘1 to ⌘5 changes what a line is, and the bar at the bottom shows it</li><li>The file stays ordinary Markdown, so it reads fine anywhere else</li><li>A script's card in the grid is the top of its first page</li></ul>]]></description>
-      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.10-202611301707/M42.zip" length="5339117" type="application/octet-stream" sparkle:edSignature="5qYtQXPxIJkSfdOrSvRLKEH7uWF0oT+D9xrI1TNpseTUHA+R90Mw+adK3xNaN4KmQskvW7Z/fvFJtpvzB/uNBQ=="/>
+      <description><![CDATA[<ul><li>Copy a range of a video. Right-click a range on the bar under an open video and choose Copy: the range goes on the clipboard as a video file of its own, ready to paste into Finder, a message or another app.</li></ul>]]></description>
+      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.10.1-202612021542/M42.zip" length="5346049" type="application/octet-stream" sparkle:edSignature="WcmLsCDZaHm7Fu5Z9zg5MreDHhZoeDJssP9Ur7SQfLkqolhhbYHvPk2dvAV3NfnCBwQ6dcq91CKHvQ/avrmoAg=="/>
     </item>
   </channel>
 </rss>
