@@ -3,13 +3,13 @@
   <channel>
     <title>M42</title>
     <item>
-      <title>0.10.1</title>
-      <pubDate>Wed, 02 Dec 2026 23:44:52 +0000</pubDate>
-      <sparkle:version>202612021542</sparkle:version>
-      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+      <title>0.11</title>
+      <pubDate>Thu, 03 Dec 2026 20:43:59 +0000</pubDate>
+      <sparkle:version>202612031242</sparkle:version>
+      <sparkle:shortVersionString>0.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Copy a range of a video. Right-click a range on the bar under an open video and choose Copy: the range goes on the clipboard as a video file of its own, ready to paste into Finder, a message or another app.</li></ul>]]></description>
-      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.10.1-202612021542/M42.zip" length="5346049" type="application/octet-stream" sparkle:edSignature="WcmLsCDZaHm7Fu5Z9zg5MreDHhZoeDJssP9Ur7SQfLkqolhhbYHvPk2dvAV3NfnCBwQ6dcq91CKHvQ/avrmoAg=="/>
+      <description><![CDATA[<ul><li>Search finds videos by the words on screen in them, shows that frame on the card and plays from it</li><li>Hover a found video to step through the frames with the word, hold Command to scrub the whole video</li><li>Results come in two groups: Contains and Looks like</li><li>Pictures are found by the words written on them</li><li>Videos saved from links get their subtitles, and search reads them</li><li>Paste or drop a picture into the search field to find what is like it</li><li>A video's badge shows the time under the pointer</li></ul>]]></description>
+      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.11-202612031242/M42.zip" length="5595187" type="application/octet-stream" sparkle:edSignature="C6Iw5UpPscgz9XzVe7zSYAycOWQ9K764IXy3k4qFQcF9z34KOkZw1nZ+JXi/eVIcqdC01xoUy0vKeNhYdu3hBw=="/>
     </item>
   </channel>
 </rss>
