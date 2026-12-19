@@ -3,13 +3,13 @@
   <channel>
     <title>M42</title>
     <item>
-      <title>0.11.1</title>
-      <pubDate>Fri, 04 Dec 2026 23:11:41 +0000</pubDate>
-      <sparkle:version>202612041509</sparkle:version>
-      <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+      <title>0.12</title>
+      <pubDate>Sat, 19 Dec 2026 01:59:57 +0000</pubDate>
+      <sparkle:version>202612181757</sparkle:version>
+      <sparkle:shortVersionString>0.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>A video opened from search zooms in from the frame its card was showing</li><li>The player takes over from the still without a fade</li></ul>]]></description>
-      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.11.1-202612041509/M42.zip" length="5597025" type="application/octet-stream" sparkle:edSignature="aoASQfc6mJStS7h8EunkthoxJRfDcuO+SEB4FXuBK2ibO9hJdRcN0hmIXS9jvagFqwDeR4lfSWa80vmfCMy3Ag=="/>
+      <description><![CDATA[<ul><li>Cues on a video: press ⌘1 to ⌘9 to mark a place, then the number alone to go back to it. Hold a cue's tab and the bar zooms in so you can pull it to the exact frame. The video's sound is drawn under its frames. Agents see a video's cues with m42 current.</li></ul>]]></description>
+      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.12-202612181757/M42.zip" length="5710240" type="application/octet-stream" sparkle:edSignature="hQqEC1k3Ni8fY5+Lfg8051iVZzAzMrQktcZ3quKSoV03HdKyGSMK1GQaPId5UDim1YyO//rObq5a7k9bHC48AA=="/>
     </item>
   </channel>
 </rss>
