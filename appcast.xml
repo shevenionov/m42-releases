@@ -3,13 +3,13 @@
   <channel>
     <title>M42</title>
     <item>
-      <title>0.12</title>
-      <pubDate>Sat, 19 Dec 2026 01:59:57 +0000</pubDate>
-      <sparkle:version>202612181757</sparkle:version>
-      <sparkle:shortVersionString>0.12</sparkle:shortVersionString>
+      <title>0.13</title>
+      <pubDate>Thu, 31 Dec 2026 19:48:47 +0000</pubDate>
+      <sparkle:version>202612311146</sparkle:version>
+      <sparkle:shortVersionString>0.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Cues on a video: press ⌘1 to ⌘9 to mark a place, then the number alone to go back to it. Hold a cue's tab and the bar zooms in so you can pull it to the exact frame. The video's sound is drawn under its frames. Agents see a video's cues with m42 current.</li></ul>]]></description>
-      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.12-202612181757/M42.zip" length="5710240" type="application/octet-stream" sparkle:edSignature="hQqEC1k3Ni8fY5+Lfg8051iVZzAzMrQktcZ3quKSoV03HdKyGSMK1GQaPId5UDim1YyO//rObq5a7k9bHC48AA=="/>
+      <description><![CDATA[<ul><li>Paste an Instagram post's link and M42 saves every picture and video in it, with the caption. When a pasted link has nothing M42 can save, it now asks before keeping it as a link.</li></ul>]]></description>
+      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.13-202612311146/M42.zip" length="5794536" type="application/octet-stream" sparkle:edSignature="vQCR/gzn8u/SfEtVbNSmZb3o2+IzD+lN4pwD6fvVLUhaijsCOsp91nrb8UIfy9HRj18ltwkAxEUpzv+hiQ0EBA=="/>
     </item>
   </channel>
 </rss>
