@@ -3,13 +3,13 @@
   <channel>
     <title>M42</title>
     <item>
-      <title>0.13</title>
-      <pubDate>Thu, 31 Dec 2026 19:48:47 +0000</pubDate>
-      <sparkle:version>202612311146</sparkle:version>
-      <sparkle:shortVersionString>0.13</sparkle:shortVersionString>
+      <title>0.14</title>
+      <pubDate>Fri, 01 Jan 2027 23:16:36 +0000</pubDate>
+      <sparkle:version>202701011514</sparkle:version>
+      <sparkle:shortVersionString>0.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Paste an Instagram post's link and M42 saves every picture and video in it, with the caption. When a pasted link has nothing M42 can save, it now asks before keeping it as a link.</li></ul>]]></description>
-      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.13-202612311146/M42.zip" length="5794536" type="application/octet-stream" sparkle:edSignature="vQCR/gzn8u/SfEtVbNSmZb3o2+IzD+lN4pwD6fvVLUhaijsCOsp91nrb8UIfy9HRj18ltwkAxEUpzv+hiQ0EBA=="/>
+      <description><![CDATA[<ul><li>Canvases are now rows of their own in the sidebar: make one for each project and put any reference on it, while the reference stays in its collection</li><li>Stacks in the grid: select a few references and press ⌘G to keep them together as one tile</li><li>Move across a stack to go through its pictures, double click to open the one showing, and click the stack's number to unfold it in place</li></ul>]]></description>
+      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.14-202701011514/M42.zip" length="6045454" type="application/octet-stream" sparkle:edSignature="ahamcWvVzKVNzQc0TmRWMhiDqePhP+qyFNEP19m4y6s/oivCI6Xzz9qtZcznEykJwXzdGDc540qG7buI811yBQ=="/>
     </item>
   </channel>
 </rss>
