@@ -3,13 +3,13 @@
   <channel>
     <title>M42</title>
     <item>
-      <title>0.15</title>
-      <pubDate>Sat, 02 Jan 2027 02:32:19 +0000</pubDate>
-      <sparkle:version>202701011830</sparkle:version>
-      <sparkle:shortVersionString>0.15</sparkle:shortVersionString>
+      <title>0.16</title>
+      <pubDate>Sat, 02 Jan 2027 03:16:47 +0000</pubDate>
+      <sparkle:version>202701011914</sparkle:version>
+      <sparkle:shortVersionString>0.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Crop a picture: open it and press C, or the Crop button. The file is never changed, and Reset brings the whole picture back</li><li>Type the crop's size in pixels, or pick a shape: Free, Original, 1 : 1, 4 : 3, 3 : 2, 16 : 9, or Custom with a ratio you type</li><li>The crop frame's sides snap to straight edges in the picture. Hold ⌘ to place a side freely</li></ul>]]></description>
-      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.15-202701011830/M42.zip" length="6251702" type="application/octet-stream" sparkle:edSignature="1txHiAUGshPaeeGvsxQjrP0jr4a5/PhvbTvLzd995qM5cvkQVeBXJ+Oid/iMa2J0k9RQXIVYPJfdHLl2pk3gBg=="/>
+      <description><![CDATA[<ul><li>Drag collections and canvases in the sidebar to put them in any order</li><li>Add Divider in a collection's or canvas's menu puts a divider under it. Dividers can be dragged too</li></ul>]]></description>
+      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.16-202701011914/M42.zip" length="6316613" type="application/octet-stream" sparkle:edSignature="DulrdaK84rZD+X8tBwN2Wesx6BXlHRoh0zF86v6Oam6pfHOxzhW+KemsnhG6qORSQgDk+wcTdmeacu5yDt6lCw=="/>
     </item>
   </channel>
 </rss>
