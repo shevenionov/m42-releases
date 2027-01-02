@@ -3,13 +3,13 @@
   <channel>
     <title>M42</title>
     <item>
-      <title>0.14</title>
-      <pubDate>Fri, 01 Jan 2027 23:16:36 +0000</pubDate>
-      <sparkle:version>202701011514</sparkle:version>
-      <sparkle:shortVersionString>0.14</sparkle:shortVersionString>
+      <title>0.15</title>
+      <pubDate>Sat, 02 Jan 2027 02:32:19 +0000</pubDate>
+      <sparkle:version>202701011830</sparkle:version>
+      <sparkle:shortVersionString>0.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Canvases are now rows of their own in the sidebar: make one for each project and put any reference on it, while the reference stays in its collection</li><li>Stacks in the grid: select a few references and press ⌘G to keep them together as one tile</li><li>Move across a stack to go through its pictures, double click to open the one showing, and click the stack's number to unfold it in place</li></ul>]]></description>
-      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.14-202701011514/M42.zip" length="6045454" type="application/octet-stream" sparkle:edSignature="ahamcWvVzKVNzQc0TmRWMhiDqePhP+qyFNEP19m4y6s/oivCI6Xzz9qtZcznEykJwXzdGDc540qG7buI811yBQ=="/>
+      <description><![CDATA[<ul><li>Crop a picture: open it and press C, or the Crop button. The file is never changed, and Reset brings the whole picture back</li><li>Type the crop's size in pixels, or pick a shape: Free, Original, 1 : 1, 4 : 3, 3 : 2, 16 : 9, or Custom with a ratio you type</li><li>The crop frame's sides snap to straight edges in the picture. Hold ⌘ to place a side freely</li></ul>]]></description>
+      <enclosure url="https://github.com/shevenionov/m42-releases/releases/download/v0.15-202701011830/M42.zip" length="6251702" type="application/octet-stream" sparkle:edSignature="1txHiAUGshPaeeGvsxQjrP0jr4a5/PhvbTvLzd995qM5cvkQVeBXJ+Oid/iMa2J0k9RQXIVYPJfdHLl2pk3gBg=="/>
     </item>
   </channel>
 </rss>
